@@ -1,0 +1,62 @@
+{
+  "name": "dsh-context-diary",
+  "version": "0.1.0",
+  "description": "Context Keeper: a DeepSeek Harness plugin that folds long sessions into first-person memories, with editable checkpoints, hierarchical recompression and an edit-learned style.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dependencies": {
+    "dsh-context-rescue": "0.2.8"
+  },
+  "scripts": {
+    "test": "node test/features.mjs && node test/smoke.mjs",
+    "check": "node --check lib/index.js && node --check client.js"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "context",
+    "memory",
+    "compaction",
+    "checkpoint",
+    "diary"
+  ],
+  "author": "秋秋",
+  "license": "MIT"
+}

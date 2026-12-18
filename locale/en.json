@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Context diary",
+    "description": "Context Keeper folds long sessions into first-person memories on a schedule or when context occupancy crosses a threshold. Open the memory-compression panel to review and edit checkpoints, add notes, recompress them into a hierarchy, and tune a style file that learns from your edits. Only normal compression and its edits are written back to the session; notes and recompression archives stay in the local timeline. Records, raw excerpts and style data live under ~/.dsh/context-keeper, and model calls use your current DSH model."
+  }
+}
