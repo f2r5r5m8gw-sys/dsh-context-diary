@@ -58,5 +58,13 @@
     "diary"
   ],
   "author": "秋秋",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/f2r5r5m8gw-sys/dsh-context-diary.git"
+  },
+  "homepage": "https://github.com/f2r5r5m8gw-sys/dsh-context-diary#readme",
+  "bugs": {
+    "url": "https://github.com/f2r5r5m8gw-sys/dsh-context-diary/issues"
+  },
   "license": "MIT"
 }

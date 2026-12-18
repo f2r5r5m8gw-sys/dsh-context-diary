@@ -30,7 +30,7 @@
 仓库目前没有构建步骤。先克隆并装好依赖：
 
 ```bash
-git clone <仓库地址> dsh-context-diary
+git clone https://github.com/f2r5r5m8gw-sys/dsh-context-diary.git
 cd dsh-context-diary
 npm install --omit=dev        # 或者 pnpm install --prod
 ```

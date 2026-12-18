@@ -30,7 +30,7 @@ Folds long sessions into a page of first-person memory instead of wiping them.
 There is no build step. Clone and install dependencies first:
 
 ```bash
-git clone <repository-url> dsh-context-diary
+git clone https://github.com/f2r5r5m8gw-sys/dsh-context-diary.git
 cd dsh-context-diary
 npm install --omit=dev        # or: pnpm install --prod
 ```
