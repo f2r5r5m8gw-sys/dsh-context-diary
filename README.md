@@ -1,4 +1,5 @@
-# 上下文管家 · dsh-context-diary
+声明部分:插件以及开源仓库全部由deepseekAI制作，如有侵权部分还请告知，以下说明也全由deepseekAI负责，如有疑问也请告知
+ #上下文管家 · dsh-context-diary
 
 把长会话折成一页有自己口气的记忆，而不是清空重来。
 
@@ -135,3 +136,4 @@ MIT，见 [LICENSE](LICENSE)。
 
 - 感谢 [dsh-context-rescue](https://github.com/Lequait/dsh-context-rescue) 和它的作者 Lequait：会话测量、折叠和摘要的基础逻辑来自它。
 - 感谢 DeepSeek Harness，让这种“会折、会记、会改”的插件有地方长出来。
+- 感谢Deepseek，全程开发以及开源
